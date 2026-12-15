@@ -305,4 +305,5 @@ impl PipelineConfig {
     pub fn to_json(&self) -> crate::Result<String> {
         serde_json::to_string(self).map_err(|e| crate::error::ConfigError::Serialize(format!("{}", e)))
     }
+
 }
